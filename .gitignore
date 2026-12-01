@@ -1,0 +1,19 @@
+# Secrets — never commit these
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Bot runtime state (created while the bot runs)
+panel_state.json
+tickets.json
+ticket_state.json
+recipe_state.json
+seen_ids.json
+
+# OS
+.DS_Store
